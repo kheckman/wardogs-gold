@@ -1,11 +1,4 @@
 {
-  "price": 320050,
-  "posted_at": "2026-11-29T02:57:54.3325080Z",
-  "sources": [
-    "Wardogstats",
-    "MetaForge"
-  ],
-  "date": "2026-11-29",
   "hooks": {
     "1559577010190286858": {
       "date": "2026-11-29",
@@ -16,5 +9,12 @@
       "message_id": "1565893039145230458"
     }
   },
-  "prev_price": 320050
+  "price": 320050,
+  "posted_at": "2026-11-29T11:47:18.2078543Z",
+  "prev_price": 320050,
+  "date": "2026-11-29",
+  "sources": [
+    "Wardogstats",
+    "MetaForge"
+  ]
 }
