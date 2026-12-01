@@ -1,12 +1,12 @@
 {
-  "prev_price": 361656,
-  "price": 347190,
+  "posted_at": "2026-12-01T20:50:08.1978396Z",
   "sources": [
     "Wardogstats",
     "MetaForge"
   ],
+  "prev_price": 361656,
+  "price": 347190,
   "date": "2026-12-01",
-  "posted_at": "2026-12-01T03:01:58.7551096Z",
   "hooks": {
     "1559577010190286858": {
       "date": "2026-12-01",
