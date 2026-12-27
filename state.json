@@ -9,12 +9,12 @@
       "date": "2026-12-27"
     }
   },
-  "posted_at": "2026-12-27T02:48:12.9674019Z",
-  "price": 389520,
   "sources": [
     "WardogsHub",
     "MetaForge"
   ],
+  "posted_at": "2026-12-27T10:02:54.6541417Z",
+  "prev_price": 389520,
   "date": "2026-12-27",
-  "prev_price": 389520
+  "price": 389520
 }
